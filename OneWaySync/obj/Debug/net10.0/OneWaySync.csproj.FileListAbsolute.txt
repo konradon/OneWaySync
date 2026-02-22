@@ -1,0 +1,14 @@
+C:\Users\Emil\RiderProjects\OneWaySync\OneWaySync\bin\Debug\net10.0\OneWaySync.exe
+C:\Users\Emil\RiderProjects\OneWaySync\OneWaySync\bin\Debug\net10.0\OneWaySync.deps.json
+C:\Users\Emil\RiderProjects\OneWaySync\OneWaySync\bin\Debug\net10.0\OneWaySync.runtimeconfig.json
+C:\Users\Emil\RiderProjects\OneWaySync\OneWaySync\bin\Debug\net10.0\OneWaySync.dll
+C:\Users\Emil\RiderProjects\OneWaySync\OneWaySync\bin\Debug\net10.0\OneWaySync.pdb
+C:\Users\Emil\RiderProjects\OneWaySync\OneWaySync\obj\Debug\net10.0\OneWaySync.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Emil\RiderProjects\OneWaySync\OneWaySync\obj\Debug\net10.0\OneWaySync.AssemblyInfoInputs.cache
+C:\Users\Emil\RiderProjects\OneWaySync\OneWaySync\obj\Debug\net10.0\OneWaySync.AssemblyInfo.cs
+C:\Users\Emil\RiderProjects\OneWaySync\OneWaySync\obj\Debug\net10.0\OneWaySync.csproj.CoreCompileInputs.cache
+C:\Users\Emil\RiderProjects\OneWaySync\OneWaySync\obj\Debug\net10.0\OneWaySync.dll
+C:\Users\Emil\RiderProjects\OneWaySync\OneWaySync\obj\Debug\net10.0\refint\OneWaySync.dll
+C:\Users\Emil\RiderProjects\OneWaySync\OneWaySync\obj\Debug\net10.0\OneWaySync.pdb
+C:\Users\Emil\RiderProjects\OneWaySync\OneWaySync\obj\Debug\net10.0\OneWaySync.genruntimeconfig.cache
+C:\Users\Emil\RiderProjects\OneWaySync\OneWaySync\obj\Debug\net10.0\ref\OneWaySync.dll
